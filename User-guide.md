@@ -1,4 +1,4 @@
-Mini Game Hub
+#Mini Game Hub
 
 ## Overview
 Mini Game Hub is a PWA using ionic and angular. It lets users play multiple mini games in one place, including a quiz, memory match, and number guessing game.
@@ -35,6 +35,7 @@ Receive feedback if your guess is too high or low
 
 Clone the repository:
 
+```bash
 git clone https://github.com/rofiatolabiyi/FrontEnd.git
 cd FrontEnd
 npm install
