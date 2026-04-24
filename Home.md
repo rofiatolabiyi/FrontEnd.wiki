@@ -35,10 +35,7 @@ Mini Game Hub is a PWA using ionic and angular. It lets users play multiple mini
 ## Installation (Run Locally)
 PWA installation:
 
-https://mini-game-hub-d95b
-[Screen Recording 2026-04-24 120946.zip](https://github.com/user-attachments/files/27051791/Screen.Recording.2026-04-24.120946.zip)
-[Screen Recording 2026-04-24 120946.zip](https://github.com/user-attachments/files/27051791/Screen.Recording.2026-04-24.120946.zip)
-2.web.app/home
+https://mini-game-hub-d95b2.web.app/home
 
 
 Clone the repository:
@@ -48,6 +45,5 @@ git clone https://github.com/rofiatolabiyi/FrontEnd.git
 cd FrontEnd
 npm install
 ionic serve
-[Screen Recording 2026-04-24 120946 (2).zip](https://github.com/user-attachments/files/27051803/Screen.Recording.2026-04-24.120946.2.zip)
 
 
